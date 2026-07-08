@@ -1,0 +1,1001 @@
+PetType,AgeMonths,Gender,Breed,Vaccinated,Sterilized,Health,AdoptionFee,Color,Quantity,AdoptionStatus
+Dog,4,Female,Indie,Yes,Yes,Needs Care,0,Mixed,1,1
+Dog,4,Male,Indie,Yes,Yes,Needs Care,20,Mixed,4,0
+Cat,76,Female,Labrador,Yes,No,Minor Injury,50,White,2,1
+Dog,12,Female,Labrador,No,No,Needs Care,50,Black,4,0
+Cat,11,Female,Pug,No,Yes,Needs Care,0,Black,2,1
+Dog,110,Male,Labrador,No,No,Minor Injury,50,White,3,1
+Dog,86,Female,Pug,Yes,Yes,Needs Care,20,White,4,1
+Cat,119,Male,Pug,No,Yes,Healthy,0,Brown,4,1
+Dog,28,Female,Indie,No,No,Needs Care,100,White,3,0
+Dog,96,Female,Pug,No,No,Minor Injury,20,White,5,1
+Dog,97,Male,Labrador,Yes,Yes,Needs Care,100,Mixed,1,1
+Cat,77,Female,Siamese,No,Yes,Needs Care,0,Mixed,3,1
+Dog,38,Female,Indie,No,Yes,Needs Care,50,Mixed,2,0
+Cat,108,Male,Indie,No,Yes,Needs Care,200,Black,5,1
+Cat,3,Male,Persian,No,Yes,Healthy,20,Mixed,1,0
+Cat,105,Male,Siamese,Yes,Yes,Needs Care,100,Mixed,2,1
+Cat,28,Male,Pug,No,No,Needs Care,50,Golden,5,1
+Dog,32,Male,Labrador,No,Yes,Needs Care,200,White,5,0
+Dog,10,Male,Indie,Yes,Yes,Minor Injury,0,Mixed,2,1
+Cat,28,Male,Pug,No,Yes,Minor Injury,100,White,1,0
+Cat,46,Female,Beagle,No,Yes,Needs Care,0,Black,4,1
+Dog,32,Male,Indie,No,Yes,Minor Injury,20,Brown,4,0
+Dog,57,Male,Labrador,Yes,Yes,Healthy,20,Golden,4,1
+Cat,28,Female,Labrador,Yes,No,Healthy,100,Brown,4,1
+Cat,90,Female,Indie,Yes,No,Healthy,0,Mixed,5,0
+Cat,8,Male,Siamese,No,Yes,Healthy,200,Black,2,0
+Dog,87,Male,Beagle,Yes,Yes,Needs Care,200,Black,5,0
+Cat,85,Female,Persian,Yes,No,Healthy,50,Golden,2,1
+Cat,41,Male,Labrador,No,Yes,Healthy,200,White,5,1
+Dog,120,Female,Labrador,Yes,No,Minor Injury,20,Golden,5,1
+Dog,86,Female,Pug,Yes,Yes,Minor Injury,0,Black,5,0
+Cat,37,Male,Pug,No,Yes,Needs Care,50,Mixed,4,1
+Dog,12,Female,Persian,Yes,Yes,Minor Injury,20,Brown,2,1
+Cat,72,Male,Labrador,Yes,Yes,Needs Care,0,Brown,5,0
+Cat,17,Male,Persian,No,Yes,Minor Injury,20,White,1,1
+Cat,80,Male,Indie,Yes,Yes,Minor Injury,0,White,3,1
+Dog,35,Male,Pug,Yes,No,Healthy,100,White,2,1
+Cat,40,Male,Indie,Yes,Yes,Minor Injury,50,Brown,1,1
+Cat,83,Female,Pug,No,Yes,Healthy,50,White,5,1
+Dog,14,Female,Persian,No,No,Needs Care,200,Black,4,0
+Cat,6,Female,Labrador,Yes,No,Minor Injury,0,Brown,5,1
+Dog,93,Female,Siamese,No,No,Minor Injury,100,Brown,5,0
+Dog,54,Female,Pug,Yes,No,Minor Injury,200,Black,3,1
+Dog,56,Female,Beagle,No,No,Needs Care,20,Mixed,4,0
+Dog,37,Female,Labrador,Yes,No,Healthy,20,White,1,0
+Dog,61,Male,Beagle,No,Yes,Needs Care,100,Golden,4,0
+Dog,84,Male,Labrador,No,Yes,Healthy,200,Golden,1,0
+Dog,59,Male,Beagle,No,No,Needs Care,200,Golden,5,1
+Dog,96,Female,Beagle,No,Yes,Needs Care,50,Mixed,4,0
+Cat,57,Male,Pug,No,Yes,Minor Injury,50,Brown,5,0
+Dog,20,Male,Beagle,Yes,Yes,Healthy,100,Golden,3,1
+Cat,54,Male,Indie,No,No,Needs Care,0,Mixed,4,1
+Dog,46,Female,Beagle,No,Yes,Minor Injury,20,Brown,4,1
+Dog,50,Female,Pug,No,Yes,Minor Injury,20,Mixed,5,0
+Cat,76,Male,Labrador,No,Yes,Minor Injury,20,Black,3,1
+Cat,28,Female,Persian,No,No,Minor Injury,100,Brown,1,1
+Dog,96,Male,Persian,Yes,Yes,Needs Care,0,Black,2,0
+Dog,80,Male,Indie,Yes,No,Needs Care,0,Mixed,2,1
+Cat,99,Female,Indie,Yes,Yes,Minor Injury,0,Mixed,1,1
+Cat,51,Male,Labrador,Yes,Yes,Needs Care,50,Mixed,1,0
+Cat,69,Female,Pug,No,Yes,Needs Care,50,Black,4,1
+Dog,56,Female,Pug,No,Yes,Minor Injury,20,Mixed,3,1
+Cat,56,Female,Persian,Yes,Yes,Minor Injury,100,White,4,1
+Cat,4,Female,Persian,Yes,No,Healthy,50,Brown,3,1
+Cat,72,Male,Siamese,Yes,Yes,Healthy,100,Golden,5,0
+Cat,83,Female,Beagle,Yes,Yes,Minor Injury,20,Golden,2,1
+Cat,61,Female,Beagle,No,No,Needs Care,100,Brown,3,1
+Dog,16,Male,Persian,Yes,Yes,Healthy,20,Golden,3,1
+Cat,13,Male,Persian,Yes,No,Healthy,50,Black,5,0
+Cat,6,Male,Siamese,No,Yes,Needs Care,100,Black,1,1
+Cat,62,Female,Persian,Yes,Yes,Minor Injury,100,Black,1,1
+Cat,10,Male,Indie,Yes,No,Healthy,20,Black,5,1
+Dog,100,Female,Beagle,No,No,Needs Care,100,Brown,5,0
+Dog,98,Male,Pug,Yes,No,Needs Care,0,White,2,0
+Dog,21,Male,Beagle,No,No,Minor Injury,0,White,3,1
+Cat,10,Male,Persian,Yes,No,Healthy,200,White,2,1
+Dog,10,Male,Indie,No,No,Minor Injury,0,Golden,3,1
+Cat,65,Female,Beagle,Yes,Yes,Minor Injury,50,Mixed,3,0
+Dog,30,Male,Pug,No,Yes,Healthy,100,Mixed,4,1
+Dog,75,Female,Pug,No,Yes,Minor Injury,50,Golden,3,1
+Dog,110,Male,Persian,No,No,Minor Injury,100,Mixed,1,1
+Dog,41,Female,Persian,Yes,No,Needs Care,0,Mixed,4,1
+Dog,25,Female,Siamese,No,No,Healthy,20,Brown,5,0
+Cat,57,Female,Labrador,Yes,Yes,Needs Care,20,Brown,5,0
+Cat,12,Male,Labrador,No,Yes,Needs Care,20,Golden,3,1
+Cat,107,Female,Beagle,Yes,No,Needs Care,20,Golden,2,0
+Dog,36,Female,Persian,No,Yes,Minor Injury,50,Mixed,5,1
+Dog,58,Female,Persian,No,No,Minor Injury,50,White,2,1
+Dog,110,Female,Labrador,No,No,Needs Care,100,Golden,2,1
+Dog,17,Female,Labrador,No,Yes,Needs Care,100,Black,2,1
+Dog,10,Female,Persian,No,No,Needs Care,0,Brown,5,1
+Cat,81,Female,Siamese,Yes,Yes,Healthy,50,White,1,1
+Dog,98,Male,Beagle,Yes,No,Healthy,0,Brown,1,1
+Cat,48,Female,Indie,Yes,No,Needs Care,20,White,2,0
+Cat,80,Male,Beagle,Yes,Yes,Minor Injury,50,Golden,3,0
+Cat,116,Female,Pug,Yes,Yes,Minor Injury,50,Mixed,3,1
+Cat,59,Female,Indie,No,No,Healthy,20,Golden,5,1
+Cat,90,Female,Labrador,No,No,Healthy,200,Black,5,1
+Cat,100,Male,Siamese,No,Yes,Needs Care,20,Mixed,3,0
+Dog,116,Male,Persian,No,Yes,Needs Care,50,White,1,1
+Cat,96,Female,Indie,Yes,Yes,Needs Care,50,Mixed,5,1
+Dog,33,Female,Persian,No,Yes,Minor Injury,0,White,2,1
+Cat,12,Female,Labrador,No,Yes,Minor Injury,50,Brown,5,1
+Cat,14,Male,Beagle,Yes,No,Needs Care,20,Black,4,1
+Cat,15,Male,Labrador,Yes,No,Minor Injury,0,Black,2,0
+Cat,59,Female,Pug,No,Yes,Minor Injury,0,Golden,5,1
+Cat,5,Female,Indie,No,No,Healthy,50,Black,3,1
+Dog,51,Female,Indie,Yes,No,Healthy,20,Mixed,1,0
+Cat,32,Male,Siamese,Yes,Yes,Needs Care,20,Mixed,2,0
+Cat,100,Male,Siamese,Yes,No,Healthy,20,Mixed,3,0
+Dog,85,Male,Indie,Yes,No,Healthy,200,Brown,1,0
+Cat,7,Male,Pug,No,Yes,Needs Care,0,Golden,4,1
+Dog,58,Male,Siamese,Yes,No,Minor Injury,0,Black,4,1
+Cat,88,Male,Beagle,No,Yes,Healthy,50,Mixed,2,0
+Dog,36,Female,Beagle,No,No,Needs Care,200,Golden,1,0
+Dog,56,Female,Indie,No,No,Minor Injury,100,Golden,1,1
+Cat,41,Female,Persian,Yes,No,Healthy,0,Black,1,1
+Dog,96,Female,Indie,Yes,No,Needs Care,0,Golden,3,1
+Dog,37,Female,Persian,Yes,Yes,Healthy,100,White,1,1
+Cat,109,Female,Labrador,No,Yes,Minor Injury,200,Mixed,5,0
+Cat,4,Male,Persian,No,No,Minor Injury,0,White,2,1
+Dog,19,Male,Labrador,Yes,No,Minor Injury,100,Brown,2,1
+Cat,93,Female,Siamese,Yes,Yes,Healthy,20,Mixed,1,0
+Cat,57,Female,Beagle,No,No,Minor Injury,20,Mixed,1,1
+Cat,15,Female,Pug,No,No,Healthy,20,Golden,5,0
+Dog,27,Female,Indie,Yes,No,Minor Injury,50,Black,1,1
+Cat,23,Male,Beagle,Yes,No,Healthy,100,Black,4,0
+Cat,118,Male,Persian,No,No,Needs Care,100,Brown,1,1
+Dog,42,Male,Siamese,No,No,Healthy,100,Black,2,1
+Cat,68,Male,Beagle,No,No,Healthy,50,White,1,0
+Dog,116,Female,Persian,Yes,Yes,Healthy,20,Brown,2,0
+Dog,98,Male,Indie,No,No,Needs Care,200,Golden,5,1
+Cat,20,Female,Labrador,No,No,Needs Care,50,Brown,5,0
+Cat,65,Male,Persian,No,No,Healthy,0,Brown,3,0
+Dog,79,Female,Beagle,Yes,No,Needs Care,20,Brown,5,1
+Dog,8,Female,Labrador,No,Yes,Needs Care,20,Black,2,1
+Cat,68,Male,Persian,No,No,Minor Injury,100,Brown,5,0
+Cat,9,Female,Labrador,No,No,Minor Injury,200,White,3,0
+Dog,118,Female,Persian,No,Yes,Needs Care,0,Brown,5,1
+Cat,105,Male,Pug,Yes,No,Needs Care,50,Black,3,1
+Dog,28,Female,Beagle,Yes,Yes,Healthy,20,Black,3,1
+Dog,65,Male,Pug,No,Yes,Needs Care,100,White,2,0
+Dog,93,Female,Labrador,No,No,Needs Care,20,Golden,5,1
+Cat,30,Male,Persian,No,Yes,Minor Injury,200,Golden,4,1
+Cat,65,Female,Indie,Yes,Yes,Minor Injury,0,Golden,3,0
+Dog,37,Male,Indie,No,No,Needs Care,20,Golden,1,0
+Cat,114,Female,Labrador,No,Yes,Minor Injury,200,Brown,2,1
+Dog,48,Male,Labrador,No,Yes,Needs Care,50,White,2,0
+Cat,118,Female,Pug,Yes,No,Minor Injury,200,Black,1,0
+Cat,28,Male,Siamese,No,Yes,Minor Injury,20,Brown,1,0
+Dog,54,Female,Labrador,Yes,No,Needs Care,200,Black,5,0
+Dog,38,Female,Labrador,No,Yes,Needs Care,100,White,1,1
+Dog,68,Male,Beagle,No,Yes,Needs Care,100,Brown,3,0
+Cat,101,Male,Persian,Yes,Yes,Needs Care,50,White,1,1
+Cat,105,Male,Pug,No,No,Needs Care,20,White,1,1
+Dog,38,Male,Labrador,Yes,Yes,Minor Injury,50,Mixed,4,1
+Cat,5,Male,Persian,No,Yes,Needs Care,50,Brown,1,1
+Cat,114,Female,Pug,No,No,Minor Injury,20,Golden,4,1
+Cat,103,Male,Pug,No,Yes,Minor Injury,200,White,5,1
+Cat,14,Male,Persian,No,No,Minor Injury,200,Golden,2,1
+Cat,58,Male,Pug,No,No,Minor Injury,0,Black,4,1
+Dog,4,Male,Siamese,No,Yes,Healthy,0,White,3,1
+Cat,73,Male,Siamese,Yes,No,Minor Injury,50,Golden,1,0
+Cat,51,Female,Pug,No,Yes,Healthy,0,White,4,1
+Dog,34,Female,Pug,No,Yes,Needs Care,50,Golden,2,0
+Dog,110,Male,Beagle,Yes,No,Healthy,50,Brown,1,1
+Cat,109,Male,Pug,Yes,No,Needs Care,20,Black,2,0
+Dog,102,Female,Labrador,No,No,Minor Injury,200,White,5,0
+Dog,40,Female,Pug,No,No,Minor Injury,200,Black,2,1
+Dog,58,Female,Pug,No,Yes,Needs Care,200,White,2,1
+Dog,107,Male,Siamese,Yes,No,Healthy,20,Brown,2,1
+Cat,109,Male,Persian,Yes,No,Healthy,50,Mixed,5,0
+Dog,76,Male,Indie,No,Yes,Healthy,0,Black,5,1
+Dog,99,Female,Siamese,Yes,No,Needs Care,200,Brown,3,1
+Dog,104,Female,Persian,No,Yes,Needs Care,0,White,4,1
+Cat,60,Male,Persian,Yes,No,Needs Care,50,Brown,4,0
+Cat,66,Male,Persian,Yes,No,Healthy,50,Golden,2,0
+Dog,7,Female,Beagle,No,Yes,Healthy,50,Mixed,3,0
+Dog,64,Female,Beagle,No,No,Healthy,0,Golden,5,1
+Dog,28,Female,Labrador,Yes,No,Minor Injury,200,Golden,3,0
+Dog,56,Male,Persian,No,No,Minor Injury,0,Golden,1,0
+Cat,71,Female,Labrador,No,No,Needs Care,50,Mixed,5,0
+Dog,13,Female,Persian,No,No,Healthy,20,Mixed,5,1
+Dog,6,Male,Indie,No,No,Needs Care,100,White,5,0
+Cat,120,Female,Indie,No,No,Needs Care,50,Mixed,5,1
+Cat,61,Male,Persian,No,Yes,Minor Injury,200,Brown,1,1
+Cat,84,Male,Pug,Yes,No,Healthy,200,Mixed,4,0
+Dog,5,Male,Indie,Yes,No,Minor Injury,100,White,4,0
+Cat,65,Female,Pug,Yes,Yes,Needs Care,20,Mixed,3,1
+Cat,41,Male,Beagle,No,No,Needs Care,50,Mixed,4,0
+Dog,36,Female,Indie,No,No,Needs Care,20,Golden,3,1
+Cat,72,Female,Persian,Yes,No,Minor Injury,50,White,3,0
+Cat,92,Male,Persian,No,No,Needs Care,100,White,2,1
+Cat,18,Male,Siamese,Yes,Yes,Healthy,200,White,2,0
+Dog,53,Female,Pug,No,Yes,Needs Care,20,Black,5,0
+Cat,84,Female,Beagle,Yes,No,Minor Injury,50,Black,1,0
+Dog,117,Male,Beagle,Yes,Yes,Minor Injury,100,White,3,0
+Dog,39,Male,Persian,No,No,Needs Care,200,Mixed,4,0
+Cat,35,Male,Labrador,No,Yes,Needs Care,100,Brown,2,0
+Cat,102,Female,Siamese,Yes,Yes,Needs Care,100,Golden,5,1
+Dog,52,Male,Indie,Yes,No,Minor Injury,20,Black,3,1
+Dog,58,Female,Persian,No,Yes,Minor Injury,50,White,1,0
+Cat,40,Male,Beagle,No,Yes,Needs Care,50,Brown,5,0
+Dog,18,Female,Indie,No,No,Minor Injury,200,Golden,5,0
+Dog,88,Male,Siamese,No,No,Healthy,200,Black,1,0
+Dog,22,Female,Siamese,No,Yes,Needs Care,20,Mixed,4,0
+Cat,104,Male,Beagle,Yes,No,Minor Injury,200,Black,5,1
+Cat,93,Male,Beagle,No,Yes,Needs Care,20,Mixed,1,0
+Cat,45,Male,Siamese,Yes,Yes,Minor Injury,0,Brown,4,0
+Dog,99,Female,Persian,No,No,Minor Injury,100,Black,5,0
+Cat,16,Male,Siamese,No,Yes,Needs Care,20,Black,1,1
+Cat,87,Female,Siamese,No,Yes,Healthy,100,Brown,2,1
+Dog,120,Male,Labrador,No,Yes,Healthy,20,Black,1,0
+Cat,77,Male,Indie,Yes,No,Minor Injury,20,Mixed,2,0
+Dog,65,Female,Indie,No,No,Healthy,50,White,5,0
+Cat,39,Female,Labrador,Yes,No,Needs Care,100,Black,3,1
+Cat,90,Female,Beagle,Yes,No,Minor Injury,20,Mixed,4,0
+Dog,39,Male,Beagle,Yes,No,Minor Injury,200,Mixed,2,1
+Dog,33,Male,Persian,Yes,No,Minor Injury,0,Mixed,2,0
+Cat,49,Male,Labrador,Yes,Yes,Minor Injury,20,Brown,3,0
+Dog,120,Male,Pug,Yes,No,Healthy,200,White,4,0
+Cat,100,Female,Beagle,No,No,Minor Injury,50,Brown,5,1
+Cat,13,Female,Persian,Yes,No,Minor Injury,100,Black,5,0
+Dog,3,Female,Siamese,No,No,Healthy,20,Brown,2,1
+Dog,64,Female,Persian,No,No,Minor Injury,20,Brown,2,0
+Cat,24,Male,Siamese,Yes,Yes,Needs Care,0,Black,4,0
+Dog,9,Male,Labrador,Yes,No,Minor Injury,0,Mixed,5,1
+Cat,3,Male,Siamese,No,Yes,Healthy,200,Brown,5,1
+Dog,65,Female,Indie,Yes,Yes,Needs Care,20,White,2,1
+Cat,35,Female,Labrador,No,No,Minor Injury,200,White,2,1
+Dog,84,Male,Labrador,No,No,Minor Injury,200,Golden,1,0
+Dog,11,Female,Beagle,No,Yes,Needs Care,0,White,2,1
+Cat,6,Male,Pug,No,Yes,Healthy,50,Black,2,0
+Cat,119,Male,Persian,Yes,Yes,Needs Care,100,Mixed,3,1
+Dog,102,Male,Siamese,No,Yes,Healthy,100,White,1,1
+Cat,100,Female,Labrador,No,No,Minor Injury,20,Brown,5,1
+Cat,24,Female,Labrador,No,Yes,Needs Care,0,Black,3,0
+Cat,92,Male,Pug,No,No,Minor Injury,0,Black,1,1
+Cat,47,Female,Labrador,Yes,Yes,Healthy,100,Golden,5,1
+Cat,14,Male,Labrador,No,Yes,Needs Care,200,Brown,4,0
+Cat,53,Female,Labrador,Yes,Yes,Needs Care,100,White,2,1
+Cat,35,Female,Indie,Yes,Yes,Minor Injury,50,Golden,3,1
+Dog,47,Female,Indie,No,Yes,Minor Injury,0,White,3,0
+Cat,43,Female,Persian,No,No,Minor Injury,200,White,3,1
+Dog,62,Female,Indie,No,No,Minor Injury,100,Mixed,2,1
+Cat,36,Female,Persian,Yes,Yes,Needs Care,200,White,5,0
+Cat,91,Male,Beagle,No,Yes,Minor Injury,100,White,3,0
+Cat,85,Male,Pug,No,No,Healthy,100,Mixed,4,1
+Cat,70,Male,Persian,Yes,Yes,Healthy,50,White,5,0
+Cat,97,Female,Beagle,Yes,Yes,Healthy,50,White,5,0
+Cat,48,Female,Beagle,Yes,No,Healthy,100,Black,3,1
+Dog,15,Male,Persian,No,No,Minor Injury,20,Mixed,4,1
+Cat,13,Female,Pug,No,No,Healthy,50,Black,1,0
+Cat,83,Male,Pug,Yes,Yes,Needs Care,20,Mixed,2,1
+Cat,60,Male,Beagle,Yes,Yes,Needs Care,100,Golden,1,0
+Cat,76,Female,Beagle,Yes,Yes,Healthy,50,Black,5,0
+Dog,47,Female,Indie,No,Yes,Minor Injury,100,Mixed,3,1
+Cat,76,Male,Persian,No,No,Needs Care,20,Brown,5,0
+Dog,41,Male,Indie,No,Yes,Healthy,50,White,5,1
+Cat,77,Male,Siamese,No,No,Healthy,100,Mixed,2,0
+Cat,37,Male,Indie,No,No,Needs Care,0,Brown,1,1
+Dog,25,Female,Siamese,No,No,Needs Care,100,Golden,4,1
+Dog,11,Male,Indie,No,Yes,Minor Injury,20,Mixed,3,0
+Cat,73,Female,Siamese,Yes,Yes,Minor Injury,200,Brown,5,0
+Cat,70,Male,Beagle,Yes,Yes,Minor Injury,0,Golden,3,1
+Dog,57,Male,Indie,Yes,No,Needs Care,200,Golden,2,0
+Dog,105,Male,Labrador,No,No,Needs Care,200,White,3,1
+Cat,74,Female,Siamese,Yes,Yes,Minor Injury,0,Brown,2,0
+Dog,19,Female,Indie,No,No,Healthy,200,Brown,4,1
+Cat,10,Male,Beagle,No,No,Minor Injury,100,Brown,5,0
+Dog,94,Female,Pug,No,Yes,Needs Care,100,White,4,0
+Cat,35,Female,Persian,No,Yes,Needs Care,100,Brown,1,0
+Dog,81,Female,Labrador,Yes,Yes,Minor Injury,100,Black,4,0
+Dog,113,Female,Indie,No,Yes,Needs Care,50,Brown,1,1
+Dog,7,Female,Pug,No,Yes,Minor Injury,0,Black,1,0
+Cat,10,Male,Siamese,Yes,No,Healthy,0,Brown,1,1
+Dog,62,Male,Indie,No,Yes,Needs Care,0,Black,3,1
+Cat,18,Female,Indie,Yes,Yes,Needs Care,200,Black,5,0
+Cat,45,Male,Pug,Yes,No,Needs Care,100,White,1,0
+Dog,97,Male,Siamese,No,No,Minor Injury,50,White,2,1
+Dog,32,Female,Pug,Yes,No,Healthy,200,Mixed,5,0
+Cat,38,Male,Indie,No,No,Healthy,20,Golden,5,0
+Dog,47,Female,Indie,No,No,Minor Injury,200,White,4,0
+Dog,76,Male,Labrador,No,Yes,Healthy,0,Golden,5,1
+Cat,55,Female,Labrador,Yes,No,Healthy,50,Black,5,0
+Dog,69,Female,Beagle,Yes,No,Needs Care,100,White,1,0
+Dog,119,Female,Labrador,No,Yes,Minor Injury,20,Black,1,0
+Dog,21,Female,Persian,No,Yes,Minor Injury,20,Brown,1,0
+Cat,104,Female,Persian,Yes,No,Needs Care,200,Black,4,1
+Cat,8,Female,Siamese,Yes,No,Healthy,50,Black,5,0
+Dog,95,Male,Labrador,Yes,Yes,Healthy,100,Brown,4,0
+Dog,120,Male,Siamese,No,Yes,Minor Injury,20,Golden,3,1
+Dog,74,Female,Labrador,Yes,Yes,Healthy,200,Black,4,0
+Cat,111,Female,Persian,No,Yes,Needs Care,100,Black,3,0
+Cat,73,Female,Pug,Yes,No,Minor Injury,200,Golden,2,0
+Dog,1,Female,Labrador,Yes,No,Needs Care,0,Brown,1,1
+Cat,14,Male,Siamese,Yes,No,Minor Injury,0,White,3,0
+Dog,118,Male,Siamese,No,No,Minor Injury,0,Mixed,1,0
+Cat,10,Male,Beagle,Yes,Yes,Minor Injury,50,Brown,4,1
+Cat,58,Female,Indie,Yes,Yes,Healthy,200,Black,2,0
+Dog,58,Female,Persian,No,Yes,Needs Care,50,White,4,1
+Cat,34,Male,Labrador,Yes,No,Needs Care,200,Black,2,1
+Dog,12,Male,Persian,No,Yes,Needs Care,50,Brown,2,0
+Cat,110,Female,Siamese,Yes,Yes,Minor Injury,0,White,1,0
+Dog,107,Male,Indie,Yes,No,Minor Injury,0,Mixed,5,1
+Dog,3,Male,Indie,No,Yes,Healthy,50,Black,1,1
+Dog,22,Female,Pug,No,No,Healthy,100,Golden,2,1
+Dog,117,Male,Persian,No,No,Healthy,0,Mixed,5,0
+Cat,64,Female,Siamese,No,Yes,Healthy,50,Golden,2,1
+Dog,83,Male,Pug,Yes,No,Needs Care,50,Golden,5,1
+Cat,117,Female,Beagle,No,Yes,Healthy,50,Mixed,2,0
+Cat,8,Female,Siamese,No,Yes,Healthy,0,White,2,1
+Dog,98,Male,Siamese,No,No,Healthy,20,White,5,1
+Cat,117,Male,Pug,No,Yes,Needs Care,20,Golden,5,1
+Dog,63,Male,Labrador,Yes,Yes,Needs Care,20,Black,5,1
+Dog,43,Male,Indie,No,Yes,Minor Injury,0,Black,2,0
+Dog,109,Female,Labrador,No,No,Needs Care,0,Brown,3,1
+Dog,21,Female,Pug,No,No,Healthy,200,Mixed,3,0
+Dog,49,Female,Pug,No,Yes,Healthy,0,Mixed,4,0
+Dog,78,Female,Siamese,Yes,Yes,Minor Injury,20,Brown,1,0
+Cat,41,Male,Pug,Yes,No,Minor Injury,0,Brown,2,0
+Dog,45,Female,Labrador,Yes,Yes,Minor Injury,100,Golden,2,1
+Cat,113,Female,Persian,No,Yes,Minor Injury,200,White,2,1
+Dog,103,Male,Persian,Yes,No,Minor Injury,0,Black,3,0
+Cat,21,Male,Siamese,Yes,No,Needs Care,200,Golden,1,1
+Dog,78,Female,Indie,Yes,Yes,Minor Injury,20,White,4,1
+Cat,39,Male,Labrador,Yes,No,Needs Care,200,Golden,2,0
+Cat,1,Female,Labrador,No,No,Healthy,0,Black,2,0
+Cat,11,Female,Labrador,No,No,Minor Injury,100,Brown,1,1
+Dog,48,Female,Persian,Yes,No,Healthy,50,Golden,4,1
+Dog,108,Female,Siamese,Yes,Yes,Needs Care,0,Black,3,1
+Dog,71,Male,Beagle,No,No,Needs Care,20,Golden,3,0
+Cat,116,Male,Siamese,Yes,Yes,Minor Injury,20,White,2,0
+Dog,6,Female,Labrador,No,Yes,Needs Care,20,Mixed,3,1
+Dog,12,Female,Siamese,No,No,Minor Injury,200,Golden,1,1
+Dog,54,Male,Indie,Yes,Yes,Needs Care,0,Brown,5,1
+Cat,34,Female,Pug,No,No,Healthy,20,Brown,4,0
+Cat,5,Female,Persian,Yes,Yes,Needs Care,100,Brown,3,0
+Cat,105,Female,Persian,No,No,Needs Care,0,White,2,1
+Cat,100,Female,Persian,No,Yes,Healthy,100,White,4,1
+Cat,106,Male,Siamese,Yes,Yes,Minor Injury,200,Golden,2,0
+Dog,25,Male,Labrador,Yes,Yes,Minor Injury,0,Brown,2,1
+Cat,106,Female,Siamese,No,Yes,Needs Care,0,White,3,1
+Cat,23,Female,Siamese,No,No,Healthy,50,Black,3,0
+Cat,7,Male,Siamese,Yes,Yes,Needs Care,20,White,3,1
+Dog,111,Male,Beagle,Yes,Yes,Needs Care,0,White,3,1
+Cat,55,Female,Persian,No,No,Healthy,100,Brown,5,1
+Dog,1,Female,Siamese,No,No,Needs Care,0,Golden,1,1
+Cat,82,Female,Persian,No,No,Healthy,20,Mixed,2,0
+Cat,85,Female,Pug,Yes,Yes,Needs Care,100,Brown,3,1
+Cat,50,Male,Siamese,Yes,No,Needs Care,20,Mixed,4,1
+Cat,109,Male,Pug,Yes,No,Healthy,100,White,3,0
+Cat,84,Male,Indie,No,Yes,Needs Care,50,Golden,3,1
+Cat,75,Female,Beagle,Yes,No,Healthy,200,Mixed,5,0
+Cat,114,Male,Siamese,Yes,No,Needs Care,50,Golden,1,0
+Dog,26,Female,Beagle,No,Yes,Minor Injury,20,Black,4,1
+Dog,41,Male,Labrador,No,No,Healthy,20,Mixed,2,1
+Dog,17,Female,Pug,No,No,Minor Injury,100,Golden,1,0
+Dog,94,Female,Labrador,No,Yes,Healthy,0,White,2,1
+Cat,17,Male,Beagle,No,Yes,Healthy,0,Brown,3,1
+Cat,56,Male,Persian,No,No,Healthy,20,Golden,1,0
+Dog,94,Male,Indie,Yes,Yes,Healthy,50,Black,4,1
+Dog,77,Male,Pug,Yes,Yes,Healthy,0,Golden,4,1
+Dog,71,Female,Beagle,Yes,Yes,Needs Care,0,Brown,4,0
+Cat,80,Male,Beagle,Yes,Yes,Minor Injury,0,Black,4,0
+Dog,100,Female,Siamese,Yes,No,Needs Care,100,Brown,2,0
+Cat,117,Male,Pug,No,No,Healthy,0,Black,1,0
+Cat,20,Male,Siamese,Yes,Yes,Minor Injury,20,Golden,3,1
+Cat,7,Male,Indie,Yes,No,Minor Injury,50,Golden,1,0
+Dog,2,Male,Pug,Yes,No,Minor Injury,100,Mixed,3,0
+Cat,105,Female,Indie,Yes,No,Minor Injury,100,Brown,4,1
+Cat,84,Male,Labrador,Yes,Yes,Healthy,0,Golden,5,1
+Cat,24,Female,Persian,Yes,Yes,Minor Injury,100,Black,4,1
+Dog,9,Female,Pug,No,Yes,Needs Care,200,Mixed,5,0
+Cat,67,Male,Beagle,Yes,No,Minor Injury,100,White,5,0
+Dog,83,Male,Siamese,No,No,Healthy,0,Golden,3,0
+Cat,36,Male,Siamese,Yes,No,Minor Injury,20,Black,4,1
+Cat,12,Female,Beagle,No,Yes,Minor Injury,0,Black,4,1
+Dog,72,Male,Labrador,No,Yes,Needs Care,100,Brown,3,0
+Dog,109,Female,Persian,No,No,Needs Care,100,Black,1,0
+Dog,44,Female,Pug,No,No,Needs Care,0,Black,2,1
+Dog,106,Female,Labrador,No,Yes,Healthy,0,Golden,2,1
+Dog,92,Female,Labrador,No,Yes,Needs Care,200,Black,4,1
+Dog,64,Male,Siamese,Yes,No,Needs Care,100,Mixed,2,0
+Dog,14,Female,Pug,No,No,Minor Injury,200,White,3,1
+Cat,38,Female,Indie,Yes,No,Needs Care,200,Brown,5,1
+Dog,26,Male,Siamese,No,No,Needs Care,20,White,5,1
+Dog,98,Female,Siamese,No,No,Needs Care,200,Brown,4,0
+Dog,4,Female,Indie,Yes,Yes,Healthy,50,White,3,1
+Cat,19,Male,Pug,No,Yes,Needs Care,0,Brown,4,0
+Dog,96,Female,Indie,No,Yes,Minor Injury,100,Golden,3,0
+Dog,96,Female,Indie,No,Yes,Needs Care,50,Mixed,5,0
+Dog,38,Female,Indie,Yes,Yes,Healthy,200,Black,4,0
+Cat,36,Female,Indie,Yes,No,Healthy,50,Golden,2,0
+Dog,119,Female,Siamese,Yes,No,Minor Injury,200,Mixed,3,0
+Cat,68,Male,Indie,Yes,Yes,Minor Injury,200,Mixed,4,0
+Cat,29,Male,Pug,No,No,Minor Injury,50,White,5,1
+Dog,15,Female,Beagle,Yes,Yes,Healthy,50,Golden,1,1
+Cat,33,Female,Labrador,No,No,Minor Injury,0,Brown,2,1
+Dog,13,Male,Siamese,Yes,Yes,Healthy,20,Golden,1,1
+Dog,69,Female,Pug,Yes,Yes,Healthy,100,Brown,1,0
+Dog,7,Male,Persian,Yes,Yes,Minor Injury,100,Golden,4,1
+Cat,41,Male,Beagle,Yes,Yes,Needs Care,200,Black,5,0
+Dog,46,Male,Persian,No,Yes,Minor Injury,100,Golden,4,0
+Cat,21,Male,Indie,No,No,Needs Care,20,Brown,3,0
+Dog,16,Male,Labrador,No,Yes,Minor Injury,20,Brown,2,1
+Dog,21,Male,Indie,No,Yes,Healthy,20,Mixed,1,1
+Dog,38,Male,Persian,Yes,Yes,Needs Care,200,Golden,3,1
+Dog,86,Male,Labrador,No,Yes,Healthy,50,Golden,4,1
+Cat,89,Male,Siamese,No,No,Minor Injury,20,Black,3,0
+Dog,92,Female,Persian,No,Yes,Needs Care,50,Golden,4,1
+Cat,100,Female,Beagle,Yes,Yes,Needs Care,200,Black,3,0
+Dog,34,Male,Pug,Yes,Yes,Needs Care,0,Mixed,5,1
+Dog,117,Male,Siamese,No,No,Needs Care,20,Brown,4,0
+Cat,18,Female,Siamese,Yes,No,Minor Injury,200,Black,2,0
+Dog,58,Male,Indie,Yes,No,Minor Injury,0,White,4,0
+Dog,34,Female,Indie,Yes,Yes,Needs Care,50,Golden,4,1
+Dog,6,Female,Labrador,No,No,Needs Care,200,Mixed,2,1
+Cat,47,Male,Siamese,No,No,Healthy,200,Golden,3,1
+Cat,102,Female,Siamese,Yes,Yes,Minor Injury,20,White,1,1
+Dog,20,Male,Indie,No,Yes,Needs Care,20,Golden,3,0
+Cat,87,Female,Beagle,Yes,Yes,Needs Care,100,Black,2,0
+Dog,74,Male,Indie,Yes,Yes,Healthy,20,Brown,2,1
+Dog,113,Female,Labrador,Yes,No,Needs Care,100,Golden,2,0
+Cat,77,Male,Siamese,Yes,No,Healthy,50,Golden,5,0
+Dog,49,Female,Indie,Yes,Yes,Healthy,200,Mixed,4,0
+Dog,23,Female,Siamese,Yes,Yes,Healthy,100,White,5,1
+Dog,115,Female,Siamese,No,No,Healthy,200,Golden,2,1
+Cat,45,Male,Beagle,Yes,No,Minor Injury,20,Black,3,1
+Cat,25,Male,Pug,Yes,Yes,Needs Care,0,Golden,2,1
+Cat,47,Male,Indie,No,No,Minor Injury,200,Golden,5,1
+Cat,88,Female,Indie,No,No,Healthy,50,Mixed,5,1
+Cat,40,Female,Pug,No,Yes,Needs Care,0,White,4,0
+Dog,28,Female,Persian,Yes,Yes,Minor Injury,0,Black,2,1
+Cat,12,Male,Persian,Yes,No,Healthy,200,Black,4,1
+Cat,92,Male,Indie,No,No,Healthy,20,Mixed,3,0
+Dog,101,Male,Siamese,Yes,Yes,Minor Injury,20,Black,2,0
+Cat,100,Female,Persian,No,No,Needs Care,20,Mixed,1,0
+Dog,71,Female,Pug,No,No,Minor Injury,20,Mixed,2,1
+Cat,74,Male,Persian,Yes,No,Needs Care,0,Mixed,1,1
+Cat,15,Female,Siamese,No,No,Minor Injury,200,Golden,2,1
+Cat,88,Female,Siamese,Yes,No,Healthy,50,Black,4,0
+Dog,103,Female,Beagle,No,Yes,Needs Care,50,White,3,0
+Cat,87,Female,Labrador,Yes,No,Minor Injury,50,White,5,1
+Dog,96,Male,Beagle,Yes,Yes,Needs Care,20,Brown,2,0
+Dog,107,Male,Siamese,No,Yes,Healthy,0,Black,4,0
+Dog,109,Female,Persian,No,No,Needs Care,50,Golden,2,1
+Cat,29,Male,Labrador,No,No,Needs Care,0,Mixed,3,1
+Dog,59,Male,Pug,No,No,Needs Care,0,Black,2,1
+Dog,42,Female,Siamese,No,Yes,Needs Care,50,White,3,1
+Cat,47,Male,Beagle,No,Yes,Minor Injury,50,Brown,4,1
+Cat,24,Male,Siamese,Yes,Yes,Needs Care,50,White,5,1
+Cat,26,Male,Pug,Yes,No,Healthy,20,Golden,4,0
+Cat,101,Female,Persian,No,Yes,Minor Injury,0,White,1,0
+Cat,61,Male,Beagle,No,No,Minor Injury,50,Mixed,5,1
+Cat,3,Female,Labrador,No,Yes,Needs Care,200,Mixed,2,1
+Cat,42,Female,Pug,No,Yes,Minor Injury,200,Brown,4,0
+Dog,82,Female,Beagle,No,Yes,Healthy,20,Brown,2,1
+Cat,84,Female,Pug,No,No,Minor Injury,100,Brown,5,1
+Cat,22,Male,Labrador,Yes,Yes,Needs Care,50,Black,2,0
+Cat,14,Male,Labrador,No,Yes,Healthy,100,Mixed,1,0
+Cat,80,Male,Labrador,No,No,Healthy,20,Brown,4,0
+Dog,68,Male,Labrador,Yes,No,Minor Injury,100,Golden,5,1
+Cat,18,Male,Siamese,No,No,Needs Care,200,Brown,3,1
+Dog,104,Male,Beagle,No,No,Minor Injury,50,White,3,0
+Dog,67,Male,Persian,No,No,Needs Care,0,Golden,4,1
+Dog,99,Female,Persian,Yes,Yes,Needs Care,50,White,4,1
+Cat,32,Male,Pug,No,No,Healthy,50,Black,4,0
+Cat,37,Female,Beagle,Yes,Yes,Healthy,20,Brown,1,1
+Cat,80,Female,Persian,No,Yes,Minor Injury,0,White,1,0
+Dog,14,Female,Persian,Yes,No,Needs Care,0,White,1,0
+Dog,64,Male,Persian,No,No,Minor Injury,50,Golden,1,1
+Dog,108,Male,Labrador,No,No,Healthy,200,Golden,2,0
+Cat,105,Female,Labrador,Yes,Yes,Minor Injury,100,White,1,0
+Cat,95,Male,Siamese,Yes,No,Minor Injury,50,Brown,2,0
+Dog,33,Female,Pug,No,Yes,Minor Injury,0,White,1,0
+Cat,42,Male,Indie,No,Yes,Minor Injury,20,Black,1,1
+Dog,48,Male,Indie,Yes,No,Healthy,200,Brown,1,0
+Cat,83,Male,Pug,Yes,Yes,Minor Injury,20,Brown,5,1
+Cat,94,Male,Labrador,No,No,Needs Care,20,Brown,1,1
+Cat,72,Female,Siamese,No,Yes,Needs Care,20,Mixed,3,1
+Cat,36,Male,Labrador,Yes,No,Minor Injury,50,Mixed,3,1
+Dog,100,Female,Pug,Yes,Yes,Needs Care,50,Mixed,2,1
+Dog,85,Female,Indie,No,Yes,Needs Care,50,Brown,4,1
+Dog,13,Male,Labrador,Yes,Yes,Healthy,20,Black,4,1
+Dog,13,Male,Siamese,No,No,Needs Care,200,Mixed,3,0
+Cat,29,Male,Labrador,Yes,No,Healthy,100,Black,3,1
+Cat,102,Male,Siamese,No,Yes,Needs Care,0,Brown,1,0
+Dog,13,Male,Siamese,No,Yes,Healthy,200,White,5,0
+Cat,96,Male,Pug,No,No,Needs Care,100,Black,2,0
+Cat,65,Female,Pug,Yes,No,Minor Injury,50,Mixed,3,1
+Cat,98,Female,Pug,No,Yes,Needs Care,200,White,4,1
+Cat,58,Female,Beagle,Yes,Yes,Minor Injury,200,Black,5,0
+Cat,1,Female,Indie,Yes,No,Healthy,50,Mixed,5,0
+Dog,5,Female,Persian,Yes,Yes,Minor Injury,50,Mixed,2,0
+Cat,104,Female,Labrador,No,Yes,Needs Care,0,Brown,4,0
+Cat,106,Male,Siamese,No,Yes,Needs Care,200,Golden,1,0
+Cat,45,Female,Beagle,Yes,Yes,Needs Care,200,Black,4,0
+Cat,68,Male,Persian,Yes,No,Needs Care,20,White,1,1
+Cat,97,Male,Indie,No,No,Minor Injury,20,White,3,0
+Cat,74,Male,Siamese,No,No,Healthy,100,Mixed,4,0
+Dog,62,Male,Beagle,No,Yes,Needs Care,200,Mixed,2,0
+Dog,35,Female,Persian,Yes,Yes,Needs Care,100,Golden,3,1
+Dog,42,Female,Siamese,Yes,No,Healthy,50,Mixed,4,0
+Cat,6,Male,Indie,No,Yes,Needs Care,0,Black,1,0
+Dog,112,Female,Labrador,No,Yes,Minor Injury,100,Golden,1,1
+Dog,95,Male,Indie,No,No,Needs Care,20,Black,4,0
+Cat,22,Male,Persian,Yes,No,Healthy,100,Black,1,1
+Cat,85,Female,Labrador,Yes,No,Needs Care,100,White,4,0
+Cat,63,Male,Indie,Yes,No,Needs Care,0,Black,2,1
+Cat,63,Female,Pug,Yes,Yes,Minor Injury,50,Brown,3,0
+Cat,104,Male,Pug,No,No,Healthy,200,Brown,2,0
+Cat,115,Female,Pug,Yes,Yes,Needs Care,100,Mixed,5,0
+Cat,31,Male,Beagle,No,No,Minor Injury,200,White,2,0
+Dog,111,Male,Persian,Yes,No,Healthy,200,White,3,0
+Dog,24,Female,Indie,Yes,No,Minor Injury,100,Brown,4,1
+Dog,100,Male,Labrador,Yes,Yes,Healthy,200,Mixed,3,0
+Dog,30,Male,Persian,Yes,No,Healthy,200,Mixed,4,1
+Dog,110,Female,Beagle,No,Yes,Healthy,20,White,1,1
+Dog,119,Female,Beagle,Yes,Yes,Healthy,0,White,4,1
+Cat,111,Female,Indie,No,No,Healthy,200,Golden,3,1
+Dog,67,Male,Beagle,No,Yes,Healthy,200,Mixed,4,0
+Cat,67,Male,Indie,No,No,Minor Injury,50,Brown,4,0
+Cat,38,Male,Pug,Yes,No,Needs Care,100,Black,5,0
+Dog,100,Male,Beagle,No,No,Minor Injury,0,White,4,0
+Cat,12,Female,Persian,Yes,Yes,Healthy,0,Golden,3,1
+Dog,68,Female,Pug,Yes,No,Needs Care,100,Black,2,1
+Dog,21,Male,Indie,Yes,No,Minor Injury,50,Golden,3,0
+Dog,116,Male,Indie,Yes,No,Healthy,100,Golden,4,0
+Cat,31,Male,Siamese,No,No,Minor Injury,100,Black,5,0
+Dog,113,Female,Siamese,Yes,Yes,Healthy,20,Black,3,0
+Dog,110,Male,Pug,No,No,Healthy,0,Black,4,0
+Dog,87,Female,Siamese,Yes,No,Needs Care,200,Brown,1,0
+Cat,42,Female,Beagle,Yes,No,Needs Care,0,Brown,4,0
+Dog,89,Female,Persian,No,Yes,Needs Care,20,Mixed,1,0
+Dog,62,Female,Beagle,No,No,Needs Care,200,Mixed,3,0
+Cat,67,Female,Beagle,Yes,Yes,Needs Care,50,White,1,0
+Dog,60,Male,Pug,Yes,No,Minor Injury,0,Brown,3,0
+Dog,82,Male,Pug,No,No,Healthy,50,Brown,5,1
+Dog,15,Female,Persian,No,Yes,Healthy,20,Brown,3,1
+Cat,103,Male,Pug,Yes,No,Healthy,100,Mixed,3,1
+Cat,119,Male,Siamese,No,No,Needs Care,200,Black,2,1
+Cat,9,Male,Persian,Yes,No,Minor Injury,200,White,5,1
+Dog,77,Male,Persian,No,Yes,Minor Injury,100,Black,4,0
+Cat,58,Female,Indie,No,Yes,Healthy,50,Black,2,0
+Cat,65,Male,Beagle,Yes,Yes,Minor Injury,100,Mixed,3,1
+Dog,99,Male,Siamese,Yes,Yes,Needs Care,0,Golden,4,0
+Dog,40,Male,Pug,Yes,No,Minor Injury,0,Black,5,1
+Dog,74,Female,Pug,Yes,No,Healthy,20,Brown,3,1
+Cat,86,Male,Persian,Yes,Yes,Minor Injury,0,Black,5,0
+Dog,70,Female,Siamese,No,No,Healthy,50,Mixed,2,0
+Dog,40,Female,Siamese,No,Yes,Healthy,0,Golden,1,0
+Cat,7,Male,Beagle,No,Yes,Needs Care,200,Mixed,4,1
+Cat,43,Male,Pug,Yes,No,Needs Care,20,Black,4,0
+Cat,40,Female,Beagle,Yes,Yes,Healthy,200,Brown,3,1
+Dog,90,Female,Persian,No,No,Healthy,0,Golden,1,1
+Cat,60,Male,Persian,No,Yes,Needs Care,0,Golden,1,1
+Dog,102,Female,Siamese,No,No,Needs Care,100,White,5,0
+Dog,62,Female,Labrador,No,Yes,Needs Care,200,Golden,4,1
+Dog,23,Male,Pug,No,Yes,Needs Care,200,Golden,3,0
+Cat,23,Female,Beagle,Yes,Yes,Needs Care,200,Golden,3,1
+Dog,12,Male,Indie,Yes,Yes,Needs Care,20,Golden,5,1
+Cat,79,Female,Indie,Yes,No,Minor Injury,200,Brown,4,1
+Dog,75,Male,Siamese,No,Yes,Minor Injury,0,Brown,5,0
+Dog,91,Female,Labrador,No,Yes,Healthy,100,Mixed,4,1
+Cat,52,Female,Beagle,Yes,Yes,Minor Injury,20,White,5,1
+Cat,108,Female,Indie,No,Yes,Healthy,0,Black,1,0
+Cat,85,Female,Indie,Yes,Yes,Needs Care,100,Golden,5,1
+Dog,59,Female,Siamese,No,No,Minor Injury,20,White,4,0
+Cat,109,Male,Pug,No,No,Needs Care,200,Brown,1,0
+Cat,91,Female,Labrador,No,Yes,Healthy,200,Brown,4,0
+Dog,32,Female,Pug,Yes,No,Needs Care,0,Brown,5,0
+Cat,59,Female,Siamese,No,No,Minor Injury,50,Brown,2,0
+Cat,94,Female,Labrador,No,Yes,Needs Care,0,Brown,5,0
+Cat,63,Male,Indie,Yes,No,Minor Injury,20,Mixed,3,1
+Cat,2,Male,Siamese,Yes,Yes,Needs Care,100,Brown,2,1
+Dog,63,Male,Siamese,Yes,No,Healthy,20,Mixed,2,1
+Cat,99,Female,Indie,No,Yes,Healthy,200,Brown,1,1
+Dog,7,Male,Beagle,No,No,Minor Injury,100,Mixed,2,1
+Cat,61,Female,Indie,No,Yes,Minor Injury,100,Golden,3,0
+Dog,118,Female,Beagle,No,No,Minor Injury,50,Black,3,1
+Cat,99,Male,Pug,Yes,No,Needs Care,20,Brown,5,0
+Dog,107,Male,Labrador,No,Yes,Needs Care,0,Golden,3,0
+Cat,33,Male,Labrador,Yes,Yes,Healthy,200,White,5,0
+Dog,12,Male,Beagle,Yes,Yes,Needs Care,20,Brown,3,1
+Dog,82,Female,Persian,No,No,Minor Injury,20,Black,3,0
+Cat,50,Female,Labrador,No,No,Healthy,100,Black,4,0
+Cat,23,Female,Labrador,Yes,No,Healthy,200,Black,4,1
+Dog,5,Male,Labrador,No,No,Healthy,100,White,1,0
+Cat,35,Male,Pug,No,No,Needs Care,0,Mixed,4,1
+Cat,52,Male,Siamese,Yes,Yes,Minor Injury,100,Black,5,1
+Cat,88,Female,Beagle,Yes,Yes,Minor Injury,200,Brown,1,1
+Cat,83,Male,Indie,Yes,No,Needs Care,20,Brown,4,0
+Cat,63,Male,Pug,No,Yes,Healthy,0,White,1,0
+Cat,50,Male,Siamese,No,No,Needs Care,100,Black,1,1
+Dog,44,Male,Beagle,Yes,Yes,Needs Care,200,Golden,5,0
+Dog,119,Male,Labrador,Yes,No,Needs Care,0,Golden,5,0
+Dog,90,Male,Labrador,Yes,Yes,Minor Injury,0,Golden,5,0
+Dog,105,Male,Labrador,No,Yes,Healthy,20,Golden,3,1
+Cat,16,Male,Persian,Yes,Yes,Needs Care,20,Brown,1,0
+Cat,19,Female,Indie,No,Yes,Minor Injury,20,Mixed,1,0
+Dog,102,Female,Indie,Yes,No,Healthy,0,Black,2,0
+Cat,54,Female,Pug,Yes,Yes,Healthy,50,Mixed,4,1
+Cat,31,Male,Siamese,Yes,Yes,Needs Care,100,Mixed,1,1
+Cat,54,Male,Siamese,Yes,Yes,Healthy,200,Black,5,1
+Dog,60,Male,Persian,Yes,Yes,Healthy,20,Golden,4,0
+Dog,86,Male,Labrador,No,No,Healthy,100,Brown,3,1
+Dog,14,Male,Siamese,Yes,Yes,Healthy,100,Mixed,1,1
+Dog,115,Male,Pug,No,No,Minor Injury,20,Brown,2,0
+Cat,30,Male,Indie,No,Yes,Minor Injury,20,Black,4,1
+Dog,114,Female,Indie,Yes,No,Healthy,100,Brown,2,1
+Dog,81,Female,Persian,Yes,No,Healthy,0,Mixed,1,1
+Dog,15,Female,Beagle,No,Yes,Minor Injury,20,Brown,5,0
+Dog,74,Male,Labrador,No,No,Healthy,200,Golden,4,1
+Dog,94,Female,Pug,Yes,Yes,Minor Injury,100,Mixed,2,0
+Dog,54,Male,Labrador,No,Yes,Minor Injury,200,Golden,4,0
+Cat,64,Male,Labrador,Yes,No,Healthy,20,Brown,3,0
+Dog,3,Female,Pug,No,Yes,Needs Care,100,Mixed,5,0
+Cat,60,Male,Pug,No,Yes,Minor Injury,100,Black,1,1
+Cat,68,Male,Persian,No,No,Needs Care,200,Mixed,5,0
+Dog,80,Female,Pug,Yes,No,Healthy,0,Golden,3,1
+Dog,47,Female,Indie,Yes,Yes,Healthy,50,White,5,1
+Dog,84,Female,Pug,Yes,Yes,Minor Injury,50,Brown,5,1
+Cat,7,Male,Persian,No,No,Minor Injury,200,Mixed,1,1
+Cat,58,Female,Pug,Yes,Yes,Minor Injury,0,Black,4,0
+Cat,10,Male,Indie,No,Yes,Needs Care,20,Golden,2,0
+Dog,38,Female,Pug,Yes,No,Minor Injury,100,Golden,1,1
+Dog,9,Male,Indie,No,No,Needs Care,50,Brown,4,1
+Cat,39,Male,Persian,Yes,No,Healthy,100,Brown,3,0
+Dog,46,Female,Beagle,Yes,Yes,Needs Care,200,Brown,2,0
+Dog,21,Male,Labrador,Yes,No,Needs Care,20,Golden,3,1
+Dog,27,Male,Pug,No,No,Healthy,50,Golden,5,0
+Cat,16,Male,Beagle,No,Yes,Minor Injury,50,White,1,1
+Cat,61,Female,Siamese,Yes,No,Minor Injury,0,Golden,1,0
+Dog,40,Male,Beagle,Yes,No,Minor Injury,0,Brown,1,0
+Dog,101,Female,Indie,Yes,Yes,Needs Care,100,Black,5,1
+Dog,63,Female,Siamese,Yes,No,Minor Injury,20,Golden,3,1
+Cat,2,Female,Persian,No,No,Minor Injury,200,Black,2,1
+Cat,103,Female,Persian,Yes,No,Needs Care,100,White,5,0
+Dog,27,Female,Beagle,No,Yes,Needs Care,100,Black,1,1
+Cat,54,Male,Siamese,No,Yes,Healthy,20,Golden,3,1
+Dog,106,Female,Siamese,No,No,Needs Care,100,White,1,0
+Dog,34,Female,Pug,No,Yes,Needs Care,50,Golden,2,1
+Dog,4,Male,Persian,No,Yes,Needs Care,50,Mixed,4,1
+Cat,81,Female,Pug,Yes,No,Needs Care,200,Black,3,0
+Dog,19,Female,Beagle,Yes,No,Healthy,0,Brown,3,1
+Cat,7,Female,Persian,Yes,Yes,Needs Care,20,Black,5,0
+Cat,112,Female,Pug,No,No,Needs Care,50,Black,5,1
+Dog,2,Male,Siamese,No,No,Minor Injury,100,Brown,2,0
+Dog,20,Male,Indie,Yes,No,Minor Injury,0,Black,2,0
+Cat,45,Female,Pug,No,Yes,Minor Injury,200,Mixed,3,0
+Cat,4,Male,Indie,Yes,Yes,Needs Care,20,Brown,2,0
+Dog,11,Female,Pug,Yes,Yes,Healthy,100,Golden,1,1
+Dog,14,Male,Pug,Yes,No,Healthy,50,Black,1,1
+Dog,97,Male,Labrador,Yes,Yes,Healthy,50,Black,1,0
+Cat,75,Female,Persian,Yes,Yes,Needs Care,200,Black,1,0
+Dog,92,Male,Persian,Yes,Yes,Needs Care,0,White,5,1
+Cat,90,Male,Beagle,Yes,Yes,Minor Injury,100,Golden,2,0
+Cat,15,Female,Labrador,No,Yes,Needs Care,20,Golden,3,1
+Dog,11,Female,Beagle,Yes,No,Minor Injury,100,Mixed,3,1
+Dog,71,Female,Persian,No,Yes,Healthy,100,Brown,2,0
+Cat,87,Male,Beagle,No,Yes,Healthy,20,Golden,4,0
+Dog,9,Female,Indie,No,Yes,Needs Care,100,Black,2,1
+Cat,36,Female,Pug,No,No,Minor Injury,200,Golden,4,1
+Dog,99,Female,Labrador,Yes,No,Minor Injury,100,White,2,0
+Dog,95,Male,Labrador,No,Yes,Healthy,100,Mixed,3,0
+Cat,80,Male,Labrador,No,No,Healthy,50,Golden,4,1
+Cat,104,Male,Labrador,No,Yes,Minor Injury,100,Brown,4,1
+Cat,5,Male,Indie,No,Yes,Minor Injury,100,White,3,1
+Cat,98,Male,Siamese,No,No,Minor Injury,200,White,5,0
+Cat,34,Female,Siamese,No,No,Minor Injury,50,Black,1,0
+Dog,108,Female,Persian,Yes,No,Minor Injury,0,Golden,3,1
+Cat,45,Male,Pug,Yes,Yes,Healthy,50,Mixed,1,1
+Dog,112,Female,Labrador,No,Yes,Healthy,200,Brown,1,1
+Cat,73,Female,Persian,Yes,No,Needs Care,0,Brown,4,1
+Cat,74,Male,Beagle,Yes,Yes,Minor Injury,100,Mixed,3,0
+Cat,47,Female,Indie,No,Yes,Needs Care,20,Brown,3,0
+Cat,74,Female,Indie,Yes,Yes,Needs Care,50,Brown,1,1
+Cat,27,Female,Labrador,No,No,Minor Injury,200,Brown,2,1
+Cat,33,Female,Pug,Yes,Yes,Needs Care,200,White,5,1
+Dog,85,Female,Persian,No,Yes,Needs Care,20,Brown,4,0
+Dog,20,Female,Beagle,No,No,Healthy,20,Golden,3,1
+Dog,33,Male,Beagle,Yes,Yes,Healthy,20,Black,2,1
+Cat,60,Female,Siamese,No,No,Needs Care,0,White,2,1
+Dog,4,Female,Persian,Yes,Yes,Needs Care,100,Black,1,0
+Cat,78,Female,Labrador,No,No,Needs Care,0,Golden,2,0
+Dog,74,Male,Siamese,No,No,Healthy,20,Mixed,1,1
+Cat,107,Female,Pug,Yes,No,Healthy,20,Black,2,0
+Cat,57,Female,Persian,Yes,No,Needs Care,50,Black,3,1
+Cat,88,Male,Persian,Yes,No,Minor Injury,50,Brown,1,0
+Dog,89,Male,Persian,No,No,Needs Care,50,Black,5,0
+Cat,50,Male,Beagle,No,No,Healthy,20,Brown,2,0
+Cat,81,Female,Pug,No,Yes,Minor Injury,0,Golden,4,1
+Cat,92,Female,Labrador,Yes,No,Needs Care,0,Brown,4,1
+Cat,89,Male,Labrador,Yes,No,Needs Care,20,Black,4,0
+Cat,41,Male,Labrador,Yes,Yes,Needs Care,20,Mixed,4,1
+Cat,62,Male,Persian,Yes,No,Minor Injury,20,Black,4,1
+Dog,51,Female,Siamese,Yes,Yes,Healthy,200,Mixed,2,0
+Cat,26,Female,Pug,Yes,Yes,Minor Injury,200,Golden,5,1
+Dog,12,Female,Indie,Yes,Yes,Needs Care,200,Golden,4,1
+Dog,29,Male,Indie,No,No,Needs Care,100,Golden,2,1
+Dog,77,Male,Persian,Yes,No,Healthy,100,White,1,1
+Cat,31,Female,Indie,No,No,Healthy,0,Golden,2,1
+Cat,88,Male,Pug,No,No,Needs Care,200,Brown,1,0
+Dog,7,Female,Indie,No,No,Needs Care,200,Black,1,1
+Cat,39,Female,Pug,No,Yes,Needs Care,0,Mixed,2,1
+Dog,65,Female,Persian,No,Yes,Healthy,50,Mixed,4,0
+Cat,15,Female,Labrador,Yes,No,Minor Injury,50,Golden,3,1
+Cat,67,Female,Beagle,Yes,No,Needs Care,100,White,5,1
+Dog,25,Male,Labrador,Yes,Yes,Healthy,100,Brown,2,1
+Cat,56,Male,Beagle,Yes,No,Minor Injury,200,Golden,4,1
+Dog,109,Male,Labrador,No,Yes,Healthy,50,White,2,1
+Dog,75,Male,Siamese,Yes,No,Healthy,20,Golden,1,1
+Dog,37,Male,Beagle,No,Yes,Minor Injury,20,Black,1,1
+Cat,59,Female,Siamese,Yes,No,Healthy,200,Golden,3,0
+Dog,111,Male,Pug,No,No,Healthy,0,Mixed,5,1
+Dog,52,Female,Indie,Yes,No,Healthy,0,White,2,1
+Cat,37,Male,Labrador,No,No,Minor Injury,50,Mixed,2,1
+Dog,107,Female,Siamese,Yes,No,Minor Injury,100,Golden,3,1
+Dog,97,Female,Persian,Yes,No,Needs Care,100,Black,1,1
+Cat,87,Male,Pug,Yes,No,Needs Care,200,Black,3,1
+Cat,11,Female,Persian,Yes,Yes,Needs Care,50,White,5,1
+Cat,73,Male,Siamese,Yes,Yes,Needs Care,0,Mixed,4,1
+Dog,60,Female,Persian,No,Yes,Needs Care,0,Black,4,0
+Dog,108,Female,Labrador,Yes,No,Needs Care,50,Brown,5,1
+Cat,80,Female,Persian,Yes,Yes,Healthy,0,Mixed,3,0
+Cat,69,Male,Labrador,No,Yes,Healthy,20,Golden,4,1
+Cat,39,Female,Pug,No,No,Healthy,20,White,1,0
+Dog,105,Male,Pug,Yes,Yes,Healthy,100,White,2,1
+Dog,12,Female,Beagle,Yes,No,Minor Injury,0,Black,2,0
+Cat,63,Female,Labrador,No,Yes,Healthy,50,Mixed,4,0
+Cat,2,Male,Pug,No,No,Minor Injury,200,Mixed,5,1
+Dog,63,Female,Beagle,No,Yes,Needs Care,0,Mixed,1,1
+Cat,71,Male,Persian,No,No,Healthy,100,Mixed,3,1
+Cat,3,Male,Persian,Yes,No,Minor Injury,100,White,5,0
+Cat,118,Female,Indie,No,No,Minor Injury,50,Golden,2,0
+Cat,89,Male,Pug,No,Yes,Healthy,20,White,5,1
+Dog,102,Female,Beagle,No,Yes,Healthy,200,Black,1,1
+Cat,46,Male,Indie,Yes,Yes,Minor Injury,100,Black,5,0
+Dog,72,Male,Beagle,No,No,Minor Injury,0,Mixed,3,0
+Dog,91,Male,Beagle,No,Yes,Healthy,200,Mixed,1,0
+Dog,22,Male,Indie,No,Yes,Needs Care,50,Golden,5,1
+Dog,20,Female,Persian,Yes,Yes,Healthy,100,Golden,1,1
+Dog,107,Female,Persian,No,Yes,Healthy,50,Brown,4,1
+Dog,20,Female,Indie,Yes,No,Minor Injury,100,Golden,5,1
+Dog,57,Male,Labrador,Yes,Yes,Minor Injury,50,Golden,2,1
+Dog,51,Male,Pug,Yes,Yes,Needs Care,200,Brown,4,1
+Cat,93,Female,Persian,Yes,No,Needs Care,200,White,4,1
+Dog,114,Female,Pug,No,No,Healthy,50,Black,1,1
+Cat,93,Male,Siamese,No,Yes,Healthy,200,Mixed,3,1
+Dog,3,Male,Siamese,No,Yes,Minor Injury,100,Mixed,1,0
+Cat,34,Female,Labrador,Yes,Yes,Minor Injury,50,Mixed,1,1
+Cat,31,Male,Persian,No,No,Needs Care,200,White,4,0
+Dog,42,Male,Persian,No,Yes,Healthy,100,Golden,1,0
+Dog,55,Male,Beagle,Yes,No,Healthy,50,Mixed,4,1
+Cat,75,Female,Pug,No,No,Needs Care,100,Golden,2,0
+Dog,63,Female,Indie,Yes,Yes,Minor Injury,100,Black,2,1
+Dog,78,Female,Labrador,Yes,No,Needs Care,50,Black,5,0
+Dog,48,Female,Persian,No,No,Minor Injury,0,White,2,1
+Dog,120,Female,Persian,Yes,Yes,Needs Care,100,Black,1,1
+Dog,112,Male,Beagle,No,No,Needs Care,100,Brown,4,1
+Dog,98,Male,Siamese,No,No,Needs Care,100,White,3,0
+Cat,50,Male,Beagle,No,Yes,Needs Care,100,Brown,1,0
+Dog,74,Female,Siamese,Yes,Yes,Healthy,200,Mixed,5,0
+Dog,97,Female,Siamese,Yes,Yes,Needs Care,200,White,1,1
+Dog,32,Female,Labrador,No,No,Needs Care,0,Golden,1,1
+Cat,24,Female,Labrador,No,No,Minor Injury,0,Black,1,0
+Cat,19,Male,Persian,Yes,Yes,Minor Injury,100,White,1,1
+Dog,4,Male,Persian,No,Yes,Minor Injury,20,Golden,3,1
+Cat,106,Male,Labrador,Yes,Yes,Needs Care,200,White,4,1
+Dog,35,Male,Persian,No,No,Healthy,100,Black,4,0
+Dog,35,Male,Indie,Yes,No,Needs Care,100,Golden,1,0
+Dog,48,Male,Indie,No,No,Healthy,0,Golden,5,1
+Dog,1,Male,Beagle,No,No,Needs Care,100,Brown,2,1
+Dog,21,Male,Persian,Yes,No,Needs Care,0,White,5,1
+Cat,27,Female,Pug,No,No,Needs Care,100,Brown,2,1
+Cat,27,Female,Siamese,No,Yes,Needs Care,20,Black,5,1
+Dog,116,Male,Pug,Yes,No,Needs Care,100,Golden,5,0
+Dog,69,Male,Pug,No,Yes,Minor Injury,100,Mixed,3,1
+Dog,108,Male,Labrador,No,No,Healthy,100,Black,2,0
+Cat,88,Female,Indie,Yes,No,Needs Care,20,White,4,1
+Dog,36,Female,Pug,Yes,Yes,Healthy,100,Black,3,1
+Cat,22,Male,Pug,Yes,Yes,Needs Care,20,Black,2,1
+Dog,113,Female,Indie,Yes,No,Needs Care,200,Golden,1,1
+Dog,110,Female,Beagle,No,No,Healthy,200,Golden,4,1
+Dog,114,Male,Labrador,No,No,Needs Care,100,Brown,1,1
+Dog,43,Male,Siamese,Yes,Yes,Needs Care,100,Black,2,0
+Dog,43,Female,Labrador,Yes,Yes,Minor Injury,100,Black,5,1
+Cat,32,Male,Beagle,Yes,No,Healthy,50,Mixed,2,0
+Cat,98,Male,Pug,No,Yes,Healthy,0,Black,4,1
+Dog,101,Male,Labrador,No,Yes,Minor Injury,200,Golden,1,0
+Dog,72,Male,Persian,No,No,Healthy,200,Golden,2,0
+Cat,50,Female,Beagle,Yes,No,Needs Care,0,Golden,5,1
+Dog,14,Male,Labrador,Yes,Yes,Needs Care,20,Mixed,3,1
+Cat,62,Female,Indie,Yes,Yes,Healthy,0,White,3,1
+Cat,40,Male,Indie,No,No,Needs Care,50,Brown,3,0
+Dog,8,Male,Siamese,Yes,No,Minor Injury,20,White,2,0
+Cat,25,Female,Pug,No,No,Needs Care,200,Brown,5,1
+Cat,43,Male,Labrador,No,Yes,Minor Injury,20,Black,2,0
+Cat,80,Male,Indie,No,No,Needs Care,100,White,4,0
+Dog,47,Male,Labrador,No,Yes,Needs Care,0,White,3,1
+Dog,81,Female,Labrador,Yes,Yes,Healthy,50,White,2,1
+Dog,44,Male,Indie,Yes,Yes,Healthy,50,Black,1,1
+Dog,49,Male,Persian,Yes,No,Minor Injury,20,Brown,3,0
+Cat,113,Male,Labrador,Yes,Yes,Healthy,20,Mixed,4,1
+Cat,77,Female,Pug,Yes,Yes,Needs Care,200,White,5,1
+Dog,42,Male,Labrador,No,Yes,Needs Care,200,Golden,2,0
+Cat,102,Male,Indie,No,No,Minor Injury,200,Golden,2,1
+Cat,68,Female,Pug,No,No,Minor Injury,200,Golden,5,0
+Dog,29,Male,Beagle,Yes,No,Healthy,50,Golden,4,0
+Cat,33,Male,Indie,Yes,No,Minor Injury,200,Brown,2,0
+Cat,66,Female,Beagle,No,No,Minor Injury,100,Brown,4,1
+Cat,49,Male,Indie,No,Yes,Minor Injury,0,Brown,1,1
+Dog,101,Female,Indie,Yes,Yes,Healthy,50,Black,5,0
+Cat,26,Female,Persian,No,No,Healthy,200,White,5,1
+Dog,99,Female,Persian,No,No,Minor Injury,200,Black,4,0
+Cat,30,Male,Pug,Yes,No,Healthy,200,Mixed,5,1
+Cat,44,Male,Persian,Yes,No,Needs Care,100,White,4,1
+Dog,48,Male,Siamese,Yes,No,Needs Care,0,Golden,3,1
+Dog,54,Female,Pug,No,No,Minor Injury,200,Black,5,0
+Dog,20,Female,Siamese,No,No,Healthy,100,Black,5,1
+Dog,61,Male,Persian,No,No,Healthy,20,Black,5,0
+Dog,106,Female,Labrador,Yes,Yes,Healthy,100,Brown,2,0
+Cat,85,Male,Beagle,Yes,No,Needs Care,0,White,3,1
+Cat,21,Male,Indie,No,No,Needs Care,0,Golden,2,0
+Dog,40,Female,Pug,No,Yes,Needs Care,200,Brown,5,0
+Cat,36,Male,Labrador,Yes,No,Healthy,100,Mixed,2,1
+Cat,59,Female,Siamese,Yes,Yes,Minor Injury,100,Brown,3,1
+Dog,54,Male,Indie,No,No,Minor Injury,20,Mixed,1,1
+Dog,31,Male,Persian,No,Yes,Needs Care,20,Golden,4,0
+Cat,10,Male,Siamese,No,No,Minor Injury,20,Brown,2,0
+Cat,4,Male,Pug,No,No,Minor Injury,100,White,4,0
+Dog,33,Male,Pug,Yes,No,Needs Care,100,Golden,4,0
+Dog,71,Male,Pug,No,Yes,Minor Injury,50,White,2,0
+Dog,23,Female,Labrador,No,Yes,Healthy,0,Brown,2,1
+Cat,23,Male,Pug,Yes,Yes,Minor Injury,0,Mixed,1,1
+Cat,57,Male,Siamese,Yes,Yes,Minor Injury,20,White,3,0
+Dog,12,Male,Beagle,Yes,Yes,Minor Injury,20,Black,2,0
+Dog,93,Male,Labrador,No,Yes,Minor Injury,50,Mixed,2,0
+Cat,55,Male,Indie,Yes,Yes,Minor Injury,50,White,1,1
+Cat,2,Female,Indie,No,Yes,Healthy,50,Mixed,3,0
+Dog,114,Male,Beagle,No,No,Healthy,200,Mixed,2,1
+Dog,77,Female,Pug,No,Yes,Minor Injury,20,Brown,4,0
+Cat,3,Female,Beagle,Yes,Yes,Healthy,0,Mixed,1,1
+Cat,31,Female,Indie,Yes,Yes,Healthy,50,Golden,3,1
+Dog,20,Female,Indie,Yes,Yes,Needs Care,200,Golden,3,0
+Cat,41,Male,Siamese,No,No,Healthy,20,Brown,3,0
+Dog,70,Male,Pug,Yes,Yes,Needs Care,100,Mixed,3,0
+Cat,81,Male,Labrador,No,Yes,Healthy,0,White,2,0
+Dog,23,Male,Indie,Yes,No,Needs Care,100,Brown,2,0
+Dog,55,Male,Siamese,Yes,No,Minor Injury,200,Golden,2,1
+Cat,11,Female,Beagle,No,Yes,Minor Injury,100,Golden,5,1
+Dog,105,Female,Labrador,No,No,Healthy,50,Mixed,5,0
+Dog,33,Female,Beagle,No,No,Minor Injury,100,Mixed,5,1
+Dog,43,Male,Pug,No,Yes,Healthy,20,Black,1,1
+Cat,52,Female,Beagle,No,No,Minor Injury,50,Mixed,1,1
+Dog,118,Male,Beagle,Yes,Yes,Minor Injury,50,Brown,5,1
+Cat,90,Male,Pug,No,No,Needs Care,20,White,4,0
+Cat,81,Male,Pug,Yes,No,Needs Care,100,White,3,0
+Dog,2,Male,Labrador,No,No,Needs Care,200,Black,5,0
+Cat,22,Female,Persian,No,No,Needs Care,50,Golden,1,0
+Cat,105,Male,Persian,Yes,No,Needs Care,50,Black,2,1
+Dog,13,Male,Pug,No,No,Needs Care,50,Golden,2,0
+Cat,24,Male,Indie,No,Yes,Needs Care,0,Golden,5,0
+Dog,26,Male,Pug,Yes,Yes,Minor Injury,100,Golden,5,0
+Dog,11,Female,Labrador,No,Yes,Minor Injury,0,Brown,1,0
+Cat,63,Male,Labrador,Yes,No,Healthy,200,Black,1,0
+Dog,49,Female,Beagle,No,No,Needs Care,100,Brown,3,1
+Cat,105,Male,Persian,No,No,Needs Care,0,Brown,3,0
+Dog,59,Female,Pug,Yes,Yes,Needs Care,0,Mixed,3,0
+Cat,58,Female,Siamese,No,Yes,Healthy,50,Black,3,0
+Cat,87,Female,Indie,No,No,Needs Care,200,Black,3,1
+Cat,85,Male,Pug,No,No,Needs Care,20,White,5,0
+Dog,64,Male,Persian,No,Yes,Minor Injury,0,Golden,5,0
+Dog,28,Male,Pug,Yes,Yes,Minor Injury,0,White,3,1
+Cat,29,Female,Pug,No,Yes,Needs Care,20,Mixed,4,0
+Cat,112,Male,Siamese,Yes,No,Minor Injury,100,Mixed,4,0
+Dog,34,Male,Persian,Yes,Yes,Healthy,50,Mixed,2,1
+Dog,74,Female,Indie,No,No,Needs Care,0,Brown,1,0
+Cat,55,Female,Persian,Yes,Yes,Healthy,100,Black,5,1
+Cat,41,Male,Persian,Yes,No,Needs Care,100,White,5,1
+Dog,96,Male,Siamese,No,No,Needs Care,0,Brown,5,1
+Dog,64,Female,Pug,No,Yes,Minor Injury,20,White,2,0
+Dog,110,Female,Pug,No,No,Needs Care,20,Black,5,1
+Cat,55,Female,Persian,No,No,Healthy,200,Brown,3,0
+Cat,13,Male,Persian,Yes,No,Minor Injury,20,Mixed,2,1
+Cat,38,Male,Indie,Yes,Yes,Needs Care,0,Brown,5,0
+Dog,49,Female,Pug,Yes,Yes,Healthy,50,Golden,2,1
+Dog,16,Female,Siamese,No,Yes,Needs Care,100,White,1,0
+Dog,51,Female,Persian,Yes,No,Needs Care,0,Golden,4,1
+Cat,48,Male,Labrador,Yes,Yes,Healthy,100,Mixed,2,1
+Dog,76,Female,Persian,Yes,Yes,Minor Injury,100,Golden,3,0
+Dog,42,Male,Pug,Yes,No,Needs Care,0,Golden,5,1
+Dog,67,Male,Indie,Yes,Yes,Needs Care,20,Black,5,1
+Cat,16,Male,Indie,Yes,Yes,Healthy,200,Brown,1,0
+Dog,65,Female,Persian,Yes,No,Needs Care,0,White,3,0
+Cat,85,Female,Indie,No,No,Needs Care,50,Mixed,5,0
+Dog,85,Male,Indie,Yes,Yes,Healthy,50,White,2,0
+Cat,36,Male,Pug,No,Yes,Needs Care,50,Brown,4,0
+Cat,59,Male,Persian,No,Yes,Needs Care,20,Black,3,0
+Cat,73,Male,Beagle,Yes,No,Minor Injury,100,Black,5,0
+Dog,35,Male,Siamese,Yes,No,Healthy,50,Black,3,1
+Cat,19,Male,Persian,Yes,Yes,Minor Injury,20,Golden,1,0
+Dog,68,Female,Siamese,No,Yes,Needs Care,50,Mixed,3,1
+Dog,115,Male,Indie,No,No,Healthy,50,Mixed,5,1
+Cat,76,Male,Persian,Yes,Yes,Needs Care,20,White,4,1
+Dog,118,Female,Pug,Yes,No,Needs Care,100,White,4,1
+Cat,65,Female,Persian,No,Yes,Minor Injury,0,Brown,4,1
+Dog,82,Male,Labrador,Yes,Yes,Healthy,200,Black,1,1
+Cat,104,Male,Beagle,Yes,No,Minor Injury,200,Mixed,1,1
+Dog,79,Male,Pug,Yes,No,Needs Care,200,Brown,2,0
+Cat,22,Male,Indie,Yes,No,Healthy,200,Brown,1,1
+Cat,49,Male,Persian,Yes,No,Needs Care,20,Mixed,1,1
+Cat,62,Female,Persian,Yes,Yes,Needs Care,200,Golden,2,1
+Dog,120,Female,Siamese,No,Yes,Minor Injury,0,Mixed,4,1
+Cat,46,Male,Labrador,No,Yes,Minor Injury,50,Black,1,1
+Cat,26,Male,Siamese,Yes,No,Healthy,100,Black,2,1
+Dog,61,Female,Persian,No,No,Minor Injury,20,Mixed,3,0
+Cat,85,Female,Indie,Yes,No,Needs Care,100,Black,3,0
+Dog,25,Female,Labrador,Yes,No,Minor Injury,50,Black,2,0
+Cat,86,Female,Labrador,No,No,Needs Care,100,White,3,1
+Cat,17,Male,Labrador,Yes,Yes,Healthy,50,Mixed,1,1
+Dog,7,Female,Beagle,Yes,No,Minor Injury,50,Brown,4,0
+Cat,32,Male,Pug,Yes,Yes,Minor Injury,0,Brown,2,1
+Dog,61,Male,Pug,Yes,Yes,Needs Care,20,White,1,0
+Cat,5,Female,Indie,Yes,No,Healthy,200,White,1,0
+Cat,53,Female,Pug,Yes,Yes,Minor Injury,100,Golden,1,1
+Dog,39,Male,Persian,No,No,Minor Injury,100,White,3,0
+Dog,6,Male,Labrador,No,Yes,Minor Injury,100,Brown,5,0
+Cat,24,Female,Beagle,No,No,Minor Injury,0,Black,1,0
+Cat,47,Female,Pug,No,Yes,Needs Care,50,White,5,1
+Dog,114,Male,Indie,Yes,Yes,Needs Care,20,White,4,0
+Dog,70,Female,Persian,No,Yes,Needs Care,20,Black,2,0
+Cat,71,Female,Siamese,No,No,Minor Injury,0,Golden,1,1
+Cat,68,Male,Indie,No,Yes,Minor Injury,0,Mixed,1,0
+Cat,64,Male,Indie,No,No,Needs Care,100,Golden,5,1
+Dog,24,Male,Indie,Yes,Yes,Needs Care,100,Mixed,5,1
+Cat,110,Male,Persian,No,Yes,Healthy,20,Black,5,0
+Cat,6,Male,Persian,Yes,No,Healthy,20,White,5,0
+Dog,84,Female,Pug,No,No,Healthy,200,Brown,2,1
+Cat,42,Male,Pug,Yes,No,Healthy,50,White,3,0
+Dog,93,Female,Pug,No,Yes,Minor Injury,20,Brown,3,0
+Cat,20,Female,Indie,No,No,Healthy,100,Black,4,0
+Cat,24,Male,Indie,No,Yes,Needs Care,50,Black,3,0
+Dog,105,Female,Pug,Yes,Yes,Healthy,0,Golden,2,1
+Cat,13,Male,Pug,Yes,Yes,Minor Injury,100,Black,1,0
+Dog,17,Male,Labrador,No,Yes,Needs Care,200,Black,1,0
+Cat,110,Male,Indie,Yes,No,Needs Care,100,White,3,1
+Cat,20,Male,Labrador,No,Yes,Healthy,0,Black,5,1
+Dog,66,Female,Indie,Yes,Yes,Healthy,20,Golden,4,0
+Cat,84,Female,Indie,No,Yes,Minor Injury,20,Black,2,0
+Cat,46,Male,Siamese,No,Yes,Minor Injury,0,Black,5,0
+Dog,55,Female,Siamese,Yes,No,Healthy,50,Mixed,3,1
+Dog,35,Female,Pug,No,No,Needs Care,0,Black,2,0
+Cat,19,Female,Beagle,No,Yes,Healthy,200,Golden,3,0
+Dog,42,Male,Indie,No,No,Minor Injury,100,Golden,4,1
+Cat,18,Male,Beagle,No,No,Needs Care,200,Golden,5,0
+Cat,11,Female,Siamese,Yes,Yes,Healthy,50,Black,2,1
+Dog,47,Female,Indie,Yes,Yes,Minor Injury,50,White,3,1
+Dog,107,Female,Indie,Yes,Yes,Healthy,20,Black,2,1
+Dog,90,Female,Persian,Yes,Yes,Needs Care,200,Black,4,0
+Dog,19,Female,Indie,Yes,Yes,Healthy,0,Mixed,4,1
+Dog,98,Male,Beagle,Yes,No,Minor Injury,100,Brown,4,0
+Cat,15,Male,Labrador,Yes,Yes,Needs Care,20,Black,4,1
+Cat,71,Female,Siamese,No,Yes,Minor Injury,20,Brown,1,1
+Dog,96,Male,Beagle,Yes,Yes,Minor Injury,20,Mixed,5,0
+Cat,62,Female,Pug,No,No,Healthy,0,Brown,4,0
+Cat,14,Male,Labrador,No,No,Healthy,20,Brown,2,0
+Dog,28,Male,Persian,Yes,Yes,Needs Care,0,White,3,0
+Dog,73,Female,Labrador,Yes,No,Healthy,50,Black,3,1
+Cat,65,Male,Persian,No,No,Healthy,0,Brown,4,0
+Dog,4,Female,Beagle,Yes,No,Healthy,20,Golden,1,0
+Dog,114,Male,Pug,Yes,Yes,Needs Care,200,Mixed,5,1
+Cat,101,Male,Persian,No,No,Needs Care,100,Black,4,0
+Dog,79,Male,Indie,No,Yes,Healthy,20,Brown,5,0
+Cat,13,Female,Persian,Yes,No,Healthy,0,Brown,5,1
+Cat,12,Male,Indie,No,No,Minor Injury,50,Golden,2,0
+Cat,6,Female,Persian,No,No,Needs Care,20,Golden,3,1
+Cat,11,Female,Siamese,No,No,Needs Care,0,Mixed,1,0
+Dog,20,Male,Persian,No,Yes,Needs Care,100,Black,2,1
+Cat,86,Male,Persian,No,No,Needs Care,200,Golden,1,0
+Dog,94,Male,Beagle,No,Yes,Minor Injury,50,Black,3,1
+Cat,28,Female,Labrador,No,No,Healthy,200,White,4,0
+Dog,41,Male,Siamese,No,Yes,Minor Injury,100,Golden,2,0
+Dog,112,Male,Pug,No,No,Minor Injury,20,Black,2,0
+Cat,52,Male,Persian,No,No,Needs Care,20,Brown,2,0
+Dog,115,Female,Persian,No,Yes,Healthy,50,Golden,4,1
+Dog,90,Female,Persian,No,Yes,Needs Care,200,White,1,0
+Cat,86,Female,Labrador,Yes,No,Healthy,100,Brown,1,1
+Cat,67,Male,Beagle,Yes,No,Needs Care,200,Black,1,0
+Dog,54,Male,Siamese,No,Yes,Minor Injury,20,White,5,0
+Cat,105,Female,Labrador,No,No,Needs Care,0,Golden,4,1
+Cat,46,Female,Siamese,No,No,Healthy,20,Golden,4,1
+Dog,71,Male,Siamese,No,No,Minor Injury,100,Brown,5,0
+Dog,104,Male,Labrador,Yes,No,Healthy,100,Mixed,5,0
+Cat,65,Male,Pug,No,No,Healthy,20,Golden,5,1
+Dog,26,Female,Labrador,No,No,Minor Injury,100,Black,3,0
+Cat,35,Female,Persian,No,Yes,Healthy,100,Black,1,0
+Dog,102,Female,Siamese,No,No,Healthy,200,Golden,2,1
+Dog,79,Female,Labrador,No,Yes,Needs Care,100,White,4,1
